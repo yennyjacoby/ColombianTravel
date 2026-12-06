@@ -1,0 +1,157 @@
+[
+  {
+    "id": 1,
+    "name": "Cartagena",
+    "image": "/images/destinations/cartagena.webp",
+    "description": "Historic coastal city with colorful colonial architecture."
+  },
+  {
+    "id": 2,
+    "name": "Medellin",
+    "image": "/images/destinations/medellin.webp",
+    "description": "The City of Eternal Spring."
+  },
+  {
+    "id": 3,
+    "name": "Bogota",
+    "image": "/images/destinations/bogota.webp",
+    "description": "Colombia's capital city and cultural center."
+  },
+  {
+    "id": 4,
+    "name": "Guatape",
+    "image": "/images/destinations/guatape.webp",
+    "description": "Famous for colorful streets and El Peñol."
+  },
+  {
+    "id": 5,
+    "name": "Santa Marta",
+    "image": "/images/destinations/santamarta.webp",
+    "description": "Gateway to Tayrona National Park."
+  },
+
+  {
+    "id": 6,
+    "name": "Villa de leyva",
+    "image": "/images/destinations/villadeleyva.webp",
+    "description": "Romantic city with white, European-style streets"
+  },
+
+  {
+    "id": 7,
+    "name": "Popayan",
+    "image": "/images/destinations/popayan.webp",
+    "description": "Beautiful white architecture in the city of Popayán."
+  },
+
+  {
+    "id": 8,
+    "name": "Cali",
+    "image": "/images/destinations/cali.webp",
+    "description": "Statue of Christ the King overlooking Cali, Colombia, surrounded by lush vegetation and an urban landscape."
+  },
+
+  {
+  "id": 9,
+  "name": "Barranquilla",
+  "image": "/images/destinations/barranquilla.webp",
+  "description": "Capital of Atlántico and home of one of the world's most famous carnivals."
+},
+{
+  "id": 10,
+  "name": "Tunja",
+  "image": "/images/destinations/tunja.webp",
+  "description": "Capital of Boyaca, known for its colonial architecture and historical heritage."
+},
+{
+  "id": 11,
+  "name": "Manizales",
+  "image": "/images/destinations/manizales.webp",
+  "description": "Capital of Caldas, surrounded by coffee plantations and spectacular mountain landscapes."
+},
+{
+  "id": 12,
+  "name": "Pereira",
+  "image": "/images/destinations/pereira.webp",
+  "description": "Capital of Risaralda, located in Colombia's beautiful Coffee Region."
+},
+{
+  "id": 13,
+  "name": "Armenia",
+  "image": "/images/destinations/armenia.webp",
+  "description": "Capital of Quindio, known for coffee culture and colorful rural landscapes."
+},
+{
+  "id": 14,
+  "name": "Bucaramanga",
+  "image": "/images/destinations/bucaramanga.webp",
+  "description": "Capital of Santander, known as the City of Parks."
+},
+{
+  "id": 15,
+  "name": "Cucuta",
+  "image": "/images/destinations/cucuta.webp",
+  "description": "Capital of Norte de Santander, an important commercial city near the Venezuelan border."
+},
+{
+  "id": 16,
+  "name": "Ibague",
+  "image": "/images/destinations/ibague.webp",
+  "description": "Capital of Tolima, known as Colombia's Musical Capital."
+},
+{
+  "id": 17,
+  "name": "Neiva",
+  "image": "/images/destinations/neiva.webp",
+  "description": "Capital of Huila, known for its warm climate and proximity to the Tatacoa Desert."
+},
+{
+  "id": 18,
+  "name": "Villavicencio",
+  "image": "/images/destinations/villavicencio.webp",
+  "description": "Capital of Meta and gateway to the vast eastern plains of Colombia."
+},
+{
+  "id": 19,
+  "name": "Yopal",
+  "image": "/images/destinations/yopal.webp",
+  "description": "Capital of Casanare, known for its Llanos culture and beautiful natural landscapes."
+},
+{
+  "id": 20,
+  "name": "Arauca",
+  "image": "/images/destinations/arauca.webp",
+  "description": "Capital of Arauca, famous for its plains, traditional music and cattle ranching culture."
+},
+{
+  "id": 21,
+  "name": "Florencia",
+  "image": "/images/destinations/florencia.webp",
+  "description": "Capital of Caqueta, surrounded by lush Amazonian landscapes and rivers."
+},
+{
+  "id": 22,
+  "name": "Mocoa",
+  "image": "/images/destinations/mocoa.webp",
+  "description": "Capital of Putumayo, known for waterfalls, rainforest and natural attractions."
+},
+{
+  "id": 23,
+  "name": "San Jose del Guaviare",
+  "image": "/images/destinations/sanjosedelguaviare.webp",
+  "description": "Capital of Guaviare, famous for ancient rock paintings and unique natural formations."
+},
+{
+  "id": 24,
+  "name": "Mitú",
+  "image": "/images/destinations/mitu.webp",
+  "description": "Capital of Vaupes, offering access to the biodiversity and indigenous cultures of the Amazon."
+},
+{
+  "id": 25,
+  "name": "Valledupar",
+  "image": "/images/destinations/valledupar.webp",
+  "description": "Capital of Cesar and birthplace of the famous Vallenato music festival."
+}
+
+]

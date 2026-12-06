@@ -19,6 +19,9 @@
   --large-font: 1.2em;
 }
 
+/* Mobile (default) */
+
+
 * {
   margin: 0;
   padding: 0;
@@ -28,15 +31,11 @@
 body {
   font-family: var(--font-body);
   font-size: var(--font-base);
-  color: var(--dark-grey);
+  color: var(--dark-text);
 }
 
 img {
   max-width: 100%;
-}
-
-.hero {
-  background-color: var(--sky-blue);
 }
 
 .hero img {
@@ -68,37 +67,108 @@ h1, h2, h3 {
 
 
 
-header {
+#main-header {
   display: flex;
   justify-content: space-between;
+  flex-direction: column;
+  align-items: center;
   padding: 0.5rem;
 }
+
+nav ul{
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: center;
+}
+
 
 p {
   padding: 0.75rem;
 }
 
-.logo {
-  line-height: 60px;
-  width: 245px;
-  overflow: hidden;
-  display: flex;
-  font-size: 30px;
-  text-align: right;
-  font-family: var(--font-headline);
+.logo-container img {
+  width: 200px;
+  height: auto;
 }
-
-
-@media screen and (min-width: 500px) {
-  body {
-    max-width: 1080px;
-    margin: auto;
-  }
-
 
 footer {
   font-size: var(--small-font);
   padding: 1em;
 }
 
+#destination-container {
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.destination-card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.destination-card img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.menu-button {
+  display: block;
+}
+
+nav {
+  display: none;
+}
+
+nav.open{
+  display: block;
+}
+
+/* Tablet */
+@media screen and (min-width: 768px) {
+  body {
+    max-width: 1080px;
+    margin: auto;
+  }
+
+  #destination-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+
+  #main-header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  nav ul {
+    flex-direction: row;
+    gap: 2rem
+  }
+
+  .menu-button {
+    display: none;
+  }
+
+  nav {
+    display: block;
+  }
+
+  nav ul {
+    display: flex;
+    flex-direction: row;
+  }
+}
+
+/* Desktop */
+@media screen and (min-width: 1024px) {
+
+  #destination-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
