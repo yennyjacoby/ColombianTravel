@@ -1,157 +1,378 @@
+
 [
   {
     "id": 1,
     "name": "Cartagena",
     "image": "/images/destinations/cartagena.webp",
-    "description": "Historic coastal city with colorful colonial architecture."
+    "description": "Historic coastal city with colorful colonial architecture.",
+    "department": "Bolivar",
+    "region": "Caribbean",
+    "climate": "Tropical",
+    "category": "Historical, Cultural, Beach",
+    "highlights": [
+      "Walled City",
+      "Castillo San Felipe de Barajas",
+      "Rosario Islands"
+    ]
   },
   {
     "id": 2,
     "name": "Medellin",
     "image": "/images/destinations/medellin.webp",
-    "description": "The City of Eternal Spring."
+    "description": "The City of Eternal Spring.",
+    "department": "Antioquia",
+    "region": "Andean",
+    "climate": "Mild and Spring-like",
+    "category": "Cultural, Urban, Nature",
+    "highlights": [
+      "Comuna 13",
+      "Plaza Botero",
+      "Arvi Park"
+    ]
   },
   {
     "id": 3,
     "name": "Bogota",
     "image": "/images/destinations/bogota.webp",
-    "description": "Colombia's capital city and cultural center."
+    "description": "Colombia's capital city and cultural center.",
+    "department": "Cundinamarca",
+    "region": "Andean",
+    "climate": "Cool and Temperate",
+    "category": "Cultural, Historical, Urban",
+    "highlights": [
+      "Monserrate",
+      "Gold Museum",
+      "La Candelaria"
+    ]
   },
   {
     "id": 4,
     "name": "Guatape",
     "image": "/images/destinations/guatape.webp",
-    "description": "Famous for colorful streets and El Peñol."
+    "description": "Famous for colorful streets and El Peñol.",
+    "department": "Antioquia",
+    "region": "Andean",
+    "climate": "Mild and Temperate",
+    "category": "Adventure, Nature, Cultural",
+    "highlights": [
+      "El Peñol Rock",
+      "Guatape Reservoir",
+      "Colorful Town Center"
+    ]
   },
   {
     "id": 5,
     "name": "Santa Marta",
     "image": "/images/destinations/santamarta.webp",
-    "description": "Gateway to Tayrona National Park."
+    "description": "Gateway to Tayrona National Park.",
+    "department": "Magdalena",
+    "region": "Caribbean",
+    "climate": "Hot and Tropical",
+    "category": "Beach, Nature, Adventure",
+    "highlights": [
+      "Tayrona National Park",
+      "Playa Blanca",
+      "Minca"
+    ]
   },
-
   {
     "id": 6,
-    "name": "Villa de leyva",
+    "name": "Villa de Leyva",
     "image": "/images/destinations/villadeleyva.webp",
-    "description": "Romantic city with white, European-style streets"
+    "description": "Romantic city with white, European-style streets.",
+    "department": "Boyaca",
+    "region": "Andean",
+    "climate": "Cool and Dry",
+    "category": "Historical, Cultural, Nature",
+    "highlights": [
+      "Plaza Mayor",
+      "Pozos Azules",
+      "El Fosil Museum"
+    ]
   },
-
   {
     "id": 7,
     "name": "Popayan",
     "image": "/images/destinations/popayan.webp",
-    "description": "Beautiful white architecture in the city of Popayán."
+    "description": "Beautiful white architecture in the city of Popayan.",
+    "department": "Cauca",
+    "region": "Andean",
+    "climate": "Mild and Temperate",
+    "category": "Historical, Cultural",
+    "highlights": [
+      "Historic Center",
+      "Puente del Humilladero",
+      "Morro de Tulcan"
+    ]
   },
-
   {
     "id": 8,
     "name": "Cali",
     "image": "/images/destinations/cali.webp",
-    "description": "Statue of Christ the King overlooking Cali, Colombia, surrounded by lush vegetation and an urban landscape."
+    "description": "Statue of Christ the King overlooking Cali, Colombia, surrounded by lush vegetation and an urban landscape.",
+    "department": "Valle del Cauca",
+    "region": "Pacific",
+    "climate": "Warm and Tropical",
+    "category": "Cultural, Music, Urban",
+    "highlights": [
+      "Cristo Rey",
+      "San Antonio Neighborhood",
+      "Bulevar del Rio"
+    ]
   },
-
   {
-  "id": 9,
-  "name": "Barranquilla",
-  "image": "/images/destinations/barranquilla.webp",
-  "description": "Capital of Atlántico and home of one of the world's most famous carnivals."
-},
-{
-  "id": 10,
-  "name": "Tunja",
-  "image": "/images/destinations/tunja.webp",
-  "description": "Capital of Boyaca, known for its colonial architecture and historical heritage."
-},
-{
-  "id": 11,
-  "name": "Manizales",
-  "image": "/images/destinations/manizales.webp",
-  "description": "Capital of Caldas, surrounded by coffee plantations and spectacular mountain landscapes."
-},
-{
-  "id": 12,
-  "name": "Pereira",
-  "image": "/images/destinations/pereira.webp",
-  "description": "Capital of Risaralda, located in Colombia's beautiful Coffee Region."
-},
-{
-  "id": 13,
-  "name": "Armenia",
-  "image": "/images/destinations/armenia.webp",
-  "description": "Capital of Quindio, known for coffee culture and colorful rural landscapes."
-},
-{
-  "id": 14,
-  "name": "Bucaramanga",
-  "image": "/images/destinations/bucaramanga.webp",
-  "description": "Capital of Santander, known as the City of Parks."
-},
-{
-  "id": 15,
-  "name": "Cucuta",
-  "image": "/images/destinations/cucuta.webp",
-  "description": "Capital of Norte de Santander, an important commercial city near the Venezuelan border."
-},
-{
-  "id": 16,
-  "name": "Ibague",
-  "image": "/images/destinations/ibague.webp",
-  "description": "Capital of Tolima, known as Colombia's Musical Capital."
-},
-{
-  "id": 17,
-  "name": "Neiva",
-  "image": "/images/destinations/neiva.webp",
-  "description": "Capital of Huila, known for its warm climate and proximity to the Tatacoa Desert."
-},
-{
-  "id": 18,
-  "name": "Villavicencio",
-  "image": "/images/destinations/villavicencio.webp",
-  "description": "Capital of Meta and gateway to the vast eastern plains of Colombia."
-},
-{
-  "id": 19,
-  "name": "Yopal",
-  "image": "/images/destinations/yopal.webp",
-  "description": "Capital of Casanare, known for its Llanos culture and beautiful natural landscapes."
-},
-{
-  "id": 20,
-  "name": "Arauca",
-  "image": "/images/destinations/arauca.webp",
-  "description": "Capital of Arauca, famous for its plains, traditional music and cattle ranching culture."
-},
-{
-  "id": 21,
-  "name": "Florencia",
-  "image": "/images/destinations/florencia.webp",
-  "description": "Capital of Caqueta, surrounded by lush Amazonian landscapes and rivers."
-},
-{
-  "id": 22,
-  "name": "Mocoa",
-  "image": "/images/destinations/mocoa.webp",
-  "description": "Capital of Putumayo, known for waterfalls, rainforest and natural attractions."
-},
-{
-  "id": 23,
-  "name": "San Jose del Guaviare",
-  "image": "/images/destinations/sanjosedelguaviare.webp",
-  "description": "Capital of Guaviare, famous for ancient rock paintings and unique natural formations."
-},
-{
-  "id": 24,
-  "name": "Mitú",
-  "image": "/images/destinations/mitu.webp",
-  "description": "Capital of Vaupes, offering access to the biodiversity and indigenous cultures of the Amazon."
-},
-{
-  "id": 25,
-  "name": "Valledupar",
-  "image": "/images/destinations/valledupar.webp",
-  "description": "Capital of Cesar and birthplace of the famous Vallenato music festival."
-}
-
+    "id": 9,
+    "name": "Barranquilla",
+    "image": "/images/destinations/barranquilla.webp",
+    "description": "Capital of Atlantico and home of one of the world's most famous carnivals.",
+    "department": "Atlantico",
+    "region": "Caribbean",
+    "climate": "Hot and Tropical",
+    "category": "Cultural, Festival, Urban",
+    "highlights": [
+      "Carnival of Barranquilla",
+      "Malecon del Rio",
+      "Museum of the Caribbean"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Tunja",
+    "image": "/images/destinations/tunja.webp",
+    "description": "Capital of Boyaca, known for its colonial architecture and historical heritage.",
+    "department": "Boyaca",
+    "region": "Andean",
+    "climate": "Cold and Temperate",
+    "category": "Historical, Cultural",
+    "highlights": [
+      "Plaza de Bolivar",
+      "Casa del Fundador",
+      "Historic Center"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Manizales",
+    "image": "/images/destinations/manizales.webp",
+    "description": "Capital of Caldas, surrounded by coffee plantations and spectacular mountain landscapes.",
+    "department": "Caldas",
+    "region": "Andean",
+    "climate": "Cool and Temperate",
+    "category": "Nature, Coffee Tourism, Adventure",
+    "highlights": [
+      "Los Nevados National Natural Park",
+      "Recinto del Pensamiento",
+      "Cable Aereo"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Pereira",
+    "image": "/images/destinations/pereira.webp",
+    "description": "Capital of Risaralda, located in Colombia's beautiful Coffee Region.",
+    "department": "Risaralda",
+    "region": "Andean",
+    "climate": "Mild and Temperate",
+    "category": "Nature, Coffee Tourism",
+    "highlights": [
+      "Ukumari Biopark",
+      "Cesar Gaviria Trujillo Viaduct",
+      "Otun Quimbaya Sanctuary"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Armenia",
+    "image": "/images/destinations/armenia.webp",
+    "description": "Capital of Quindio, known for coffee culture and colorful rural landscapes.",
+    "department": "Quindio",
+    "region": "Andean",
+    "climate": "Mild and Temperate",
+    "category": "Nature, Coffee Tourism, Cultural",
+    "highlights": [
+      "National Coffee Park",
+      "Quindio Botanical Garden",
+      "Cocora Valley"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Bucaramanga",
+    "image": "/images/destinations/bucaramanga.webp",
+    "description": "Capital of Santander, known as the City of Parks.",
+    "department": "Santander",
+    "region": "Andean",
+    "climate": "Warm and Mild",
+    "category": "Urban, Nature, Adventure",
+    "highlights": [
+      "Chicamocha National Park",
+      "Garcia Rovira Park",
+      "La Mesa de los Santos"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Cucuta",
+    "image": "/images/destinations/cucuta.webp",
+    "description": "Capital of Norte de Santander, an important commercial city near the Venezuelan border.",
+    "department": "Norte de Santander",
+    "region": "Andean",
+    "climate": "Hot and Dry",
+    "category": "Historical, Cultural, Urban",
+    "highlights": [
+      "Historical Center",
+      "Simon Bolivar Park",
+      "Santander Park"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Ibague",
+    "image": "/images/destinations/ibague.webp",
+    "description": "Capital of Tolima, known as Colombia's Musical Capital.",
+    "department": "Tolima",
+    "region": "Andean",
+    "climate": "Warm and Temperate",
+    "category": "Cultural, Music, Nature",
+    "highlights": [
+      "Conservatory of Tolima",
+      "Combeima Canyon",
+      "Musical Park"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Neiva",
+    "image": "/images/destinations/neiva.webp",
+    "description": "Capital of Huila, known for its warm climate and proximity to the Tatacoa Desert.",
+    "department": "Huila",
+    "region": "Andean",
+    "climate": "Hot and Dry",
+    "category": "Nature, Adventure, Cultural",
+    "highlights": [
+      "Tatacoa Desert",
+      "Magdalena River",
+      "San Pedro Festival"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Villavicencio",
+    "image": "/images/destinations/villavicencio.webp",
+    "description": "Capital of Meta and gateway to the vast eastern plains of Colombia.",
+    "department": "Meta",
+    "region": "Orinoquia",
+    "climate": "Warm and Tropical",
+    "category": "Nature, Adventure, Cultural",
+    "highlights": [
+      "Bioparque Los Ocarros",
+      "Vereda El Carmen",
+      "Llanos Plains"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Yopal",
+    "image": "/images/destinations/yopal.webp",
+    "description": "Capital of Casanare, known for its Llanos culture and beautiful natural landscapes.",
+    "department": "Casanare",
+    "region": "Orinoquia",
+    "climate": "Hot and Tropical",
+    "category": "Nature, Wildlife, Cultural",
+    "highlights": [
+      "Llanos Plains",
+      "Hato La Aurora",
+      "Caño Arietes"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Arauca",
+    "image": "/images/destinations/arauca.webp",
+    "description": "Capital of Arauca, famous for its plains, traditional music and cattle ranching culture.",
+    "department": "Arauca",
+    "region": "Orinoquia",
+    "climate": "Hot and Tropical",
+    "category": "Cultural, Nature, Wildlife",
+    "highlights": [
+      "Arauca River",
+      "Llanos Plains",
+      "Coleo Traditions"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Florencia",
+    "image": "/images/destinations/florencia.webp",
+    "description": "Capital of Caqueta, surrounded by lush Amazonian landscapes and rivers.",
+    "department": "Caqueta",
+    "region": "Amazon",
+    "climate": "Warm and Humid",
+    "category": "Nature, Adventure, Ecotourism",
+    "highlights": [
+      "La Avispa Waterfall",
+      "Las Pailas Natural Pools",
+      "Amazonian Rainforest"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Mocoa",
+    "image": "/images/destinations/mocoa.webp",
+    "description": "Capital of Putumayo, known for waterfalls, rainforest and natural attractions.",
+    "department": "Putumayo",
+    "region": "Amazon",
+    "climate": "Warm and Humid",
+    "category": "Nature, Adventure, Ecotourism",
+    "highlights": [
+      "Fin del Mundo Waterfall",
+      "Hornoyaco Waterfall",
+      "Suruma Nature Reserve"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "San Jose del Guaviare",
+    "image": "/images/destinations/sanjosedelguaviare.webp",
+    "description": "Capital of Guaviare, famous for ancient rock paintings and unique natural formations.",
+    "department": "Guaviare",
+    "region": "Amazon",
+    "climate": "Warm and Humid",
+    "category": "Nature, Adventure, Historical",
+    "highlights": [
+      "Cerro Azul",
+      "Tranquilandia",
+      "Puerta de Orion"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Mitu",
+    "image": "/images/destinations/mitu.webp",
+    "description": "Capital of Vaupes, offering access to the biodiversity and indigenous cultures of the Amazon.",
+    "department": "Vaupes",
+    "region": "Amazon",
+    "climate": "Hot and Humid",
+    "category": "Nature, Ecotourism, Cultural",
+    "highlights": [
+      "Vaupes River",
+      "Indigenous Communities",
+      "Amazon Rainforest"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Valledupar",
+    "image": "/images/destinations/valledupar.webp",
+    "description": "Capital of Cesar and birthplace of the famous Vallenato music festival.",
+    "department": "Cesar",
+    "region": "Caribbean",
+    "climate": "Hot and Dry",
+    "category": "Cultural, Music, Nature",
+    "highlights": [
+      "Vallenato Legend Festival",
+      "Hurtado River",
+      "Sierra Nevada de Santa Marta"
+    ]
+  }
 ]

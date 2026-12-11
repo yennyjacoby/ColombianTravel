@@ -13,3 +13,5 @@ export function getRandomDestinations(destinations, number =3){
     shuffled.sort(() => Math.random() - 0.5);
     return shuffled.slice(0, number);
 } 
+
+
